@@ -1,0 +1,5 @@
+target/
+data/
+*.class
+*.jar
+.DS_Store
